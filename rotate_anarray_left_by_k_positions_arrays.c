@@ -5,20 +5,20 @@ int main() {
 int n;
     scanf("%d",&n);
     int a[n];
-    int i,j;
+    int i;
     
 for(int i=0;i<n;i++)
     {
         scanf("%d",&a[i]);
     }
   int k=2;
-           for(int j=k;j<n;j++)
+           for(int i=k;i<n;i++)
                {
-                   printf("%d",a[j]);
+                   printf("%d",a[i]);
                }
-    for(int j=0;j<k;j++)
+    for(int i=0;i<k;i++)
         {
-            printf("%d",a[j]);
+            printf("%d",a[i]);
         }
        
    
