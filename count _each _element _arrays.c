@@ -7,7 +7,9 @@ int main()
     for(i=0;i<5;i++)
         {
           if(visited[i]==1)
+          {
         continue;
+          }
 
         count=1;
 
