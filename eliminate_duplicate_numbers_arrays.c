@@ -5,14 +5,14 @@ int n;
     scanf("%d",&n);
     int a[n],visited[n];
     int i,j;
-    for(int i=0;i<n;i++)
-        {
-            visited[i]=0;
-        }
-for(int i=0;i<n;i++)
+ for(int i=0;i<n;i++)
     {
         scanf("%d",&a[i]);
     }
+ for(int i=0;i<n;i++)
+        {
+            visited[i]=0;
+        }
    for(int i=0;i<n;i++)
        {
            for(int j=i+1;j<n;j++)
