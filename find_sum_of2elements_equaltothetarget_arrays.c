@@ -16,7 +16,7 @@ int n;
             for(j=0;j<n;j++)
                 {
                     if(a[i]+a[j]==target)
-                        printf("%d ",a[i],a[j]);
+                        printf("The target is equal to sum of these 2 numbers %d %d ",a[i],a[j]);
                 }
         }
     return 0;
